@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the V69 snapshot when using this research code."
+type: software
+title: "MoveLab: Single Move Analysis in Chess with Learned Value Prediction and Automated Validation"
+authors:
+  - name: "Xu-Yaoxin"
+version: "V69"
+date-released: 2026-12-23
+repository-code: "https://github.com/Xu-Yaoxin/MoveLab"
+url: "https://github.com/Xu-Yaoxin/MoveLab/tree/v69"
+keywords:
+  - chess
+  - value prediction
+  - paired evaluation

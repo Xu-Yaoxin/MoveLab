@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+*.pgn
+*.zst
+*.npz
+*.jsonl
+!examples/*.jsonl
+out/
+runs/
+dist/
+*.zip
+stockfish*
